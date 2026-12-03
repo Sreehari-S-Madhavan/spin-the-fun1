@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">FreeSpin</string>
+    <string name="title_activity_main">FreeSpin</string>
+    <string name="package_name">com.freespin.app</string>
+    <string name="custom_url_scheme">com.freespin.app</string>
+</resources>

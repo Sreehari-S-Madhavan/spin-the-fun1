@@ -1,0 +1,12 @@
+{
+  "appId": "com.freespin.app",
+  "appName": "FreeSpin",
+  "webDir": "dist",
+  "backgroundColor": "#11101c",
+  "plugins": {
+    "StatusBar": {
+      "style": "LIGHT",
+      "backgroundColor": "#11101c"
+    }
+  }
+}
